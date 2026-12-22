@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/888a24b838.js" crossorigin="anonymous"></script>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        header{
+            display: flex;
+            justify-content: space-between;
+           /* border: 2px solid black;*/
+            padding: 10px;
+            
+        }
+        .profile{
+            border-radius: 50%;
+        }
+
+        div{
+            /*border:2px solid brown;*/
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        header a{
+            color: black;
+            font-size: 20px;
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+
+        .logo{
+            width: 350px;
+        }
+
+        .search-box{
+            border: 2px solid rgb(174, 169, 169);
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            width: fit-content;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 0 20px;
+            border-radius: 25px;
+        }
+
+        .search-box input{
+            width: 400px;
+            border: none;
+            outline: none;
+            height: 40px;
+        }
+        span{
+            /*border:1px solid;*/
+            background-color: rgb(241, 234, 234);
+            padding: 5px 10px;
+
+            border-radius: 25px;
+        }
+        main{
+            /*border:2px solid;*/
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 50vh;
+            gap: 25px;
+        }
+
+        .btns button{
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 25px;
+            border:none;
+            background-color: rgb(235, 228, 228)
+        }
+        .btns{
+            display: flex;
+            gap: 20px;
+        
+        }
+        ul{
+            list-style-type: none;
+            display: flex;
+            gap: 10px;
+            
+        }
+        .lang{
+            display: flex;
+            gap: 5px;
+            font-size: 18px;
+
+        
+        }
+        main ul a{
+            text-decoration: none;
+        }
+        footer{
+            border-top: 1px solid;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px 20px 10px;
+            
+
+        }
+        body{
+            /*border:5px solid green;*/
+            height: 100vh;
+            display:flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        footer ul a{
+            text-decoration: none;
+            font-size: 18px;
+            color:black;
+        }
+
+
+
+
+    </style>
+
+
+</head>
+<body>
+
+    <header>
+
+        <div class="left-side">
+            <a href="">About</a>
+        <a href="">Store</a>
+        </div>
+
+        <div class="right-side">
+        <a href="">Gmail</a>
+        <a href="">Images</a>
+        <img src="https://ssl.gstatic.com/gb/images/bar/al-icon.png" alt="">
+        <img class="profile" src="https://lh3.googleusercontent.com/ogw/AF2bZyjXCjPMwDTR0n9aarV5G_0s99MEC_NJNhNWg3lj5tYovA=s32-c-mo" alt="Meiy"> 
+        </div>
+
+    </header>
+
+    <main>
+        <img src="/google image.png" class="logo" alt="Meiy">
+
+        <div class="search-box">
+            <i class="fa-solid fa-plus"></i>
+            <input type="text">
+            <i class="fa-solid fa-microphone"></i>
+            <i class="fa-solid fa-camera"></i>
+            <span>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                AI mode
+            </span>
+
+        </div>
+        <div class="btns">
+
+            <button><i class="fa-solid fa-image"></i>Create image</button>
+            <button><i class="fa-solid fa-file"></i>ask about files</button>
+            <button><i class="fa-solid fa-brain"></i>Brainstrom</button>
+            <button><i class="fa-solid fa-face-smile-beam"></i>i'm Feeling lucky</button>
+        </div>
+
+        <div class="lang">
+            <p> Google Offered in:</p>
+            <ul>
+                <li><a href="">हिन्दी</a></li>
+                <li><a href="">தமிழ்</a></li>
+                <li><a href="">日本語</a></li>
+                <li><a href="">한국어</a></li>
+                <li><a href="">한국어</a></li>
+                <li><a href="">中文</a></li>
+                <li><a href="">Français</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <ul>
+            <li><a href="">Advertising</a></li>
+            <li><a href="">Business</a></li>
+            <li><a href="">How Search Works</a></li>
+
+        </ul>
+
+        <ul>
+            <li><a href="">Privacy</a></li>
+            <li><a href="">Terms</a></li>
+        </ul>
+    </footer>
+    
+
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>instagram</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        main{
+           /* border: 5px solid ;*/
+            height: 85vh;
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+        }
+        footer{
+            /*border: 5px solid blue;*/
+            height:15vh;
+        }
+        .left{
+            /*border: 5px solid maroon;*/
+            display: grid;
+            grid-template-columns: 1fr 5fr;
+        }
+        .right{
+            /*border: 5px solid green;*/
+            border-left: 1px solid;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo{
+           /* border: 2px solid hotpink;*/
+            padding: 40px;
+
+        }
+        .insta-img{
+            /*border: 2px solid navy;*/
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo img{
+            width:60px;
+        
+        }
+        .insta-img img{
+            width: 75%;
+            height:75%;
+        }
+        span{
+            display: block;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 41px;
+         color: #ff0069;
+         /*text-align: center;*/
+        
+}
+        
+        h1{
+            font-size: 45px;
+            text-align: center;
+
+        }
+        .login{
+            /*border:1px solid;*/
+            display: flex;
+            flex-direction: column;
+            gap:20px;
+            width:88%;
+            padding: 50px 10px;
+        }
+        .login input{
+            border: 1px solid;
+            padding: 20px;
+            border-radius: 20px;
+            background-color: white;
+            font-size: 16px;
+        
+        }
+        .login input:hover{
+            background-color: gainsboro;
+        }
+        .login button{
+            padding: 15px;
+            border-radius: 50px;
+            
+        }
+        
+        .login-btn{
+            background-color: #0866FF;
+            color: white;
+            font-size: 16px;
+            font-weight: 600%;
+        }
+        .login-btn:hover{
+            background-color: aliceblue;
+            color: black;
+        }
+        .forgot-btn{
+            background-color: white;
+            font-size: 16px;
+            border: none;
+        }
+        .forgot-btn:hover{
+            background-color: gainsboro;
+        }
+        .login-fb{
+            background-color: gainsboro;
+            font-size: 16px;
+            border-radius:25px ;
+            border:none;
+        }
+        .acc-btn{
+            border: 1px solid #0866FF;
+            border-radius: 25px;
+            font-size: 16px;
+            color: #0866FF;
+            font-weight: 600;
+
+        }
+        h3{
+            text-align: center;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+        }
+        h4{
+            font-size: 25px;
+        }
+        footer .lang{
+            border-top:1px solid;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px 20px;
+            
+        }
+        footer .lang a{
+            color: black;
+            text-decoration: none;
+            font-size: 16px;   
+        }
+       footer .lang a:hover{
+            text-decoration: underline;
+        }
+        p{
+            text-align: center;
+
+        }
+        
+
+
+
+
+        
+    
+
+
+    </style>
+
+
+</head>
+
+
+<body>
+
+
+    <main>
+        <div class="left">
+            <div class="logo">
+                <img src="/frontend/insta img.png" alt="meiy">
+            </div>
+            <div class="insta-img">
+                <h1>See everyday moments from your<span>Close friends</span> </h1>
+                <img src="https://static.cdninstagram.com/rsrc.php/yN/r/-erGonz07kB.webp"alt="meii"></img>
+            </div>
+
+
+        </div>
+
+
+
+        <div class="right">
+            <div class="login">
+                <h4> Login into Instagram </h4>
+                <input type="text" placeholder="Mobile number,username or email">
+                <input type="password" placeholder="password">
+                <button class="login-btn">Login</button>
+                <button class="forgot-btn">Forgot password?</button>
+
+                <button class="login-fb"> login in with Facebook</button>
+
+                <button class="acc-btn">Create New Account</button>
+                <h3>Meta</h3>
+
+        </div>
+    </main>
+
+
+
+    <footer>
+        <div class="lang">
+               <a href="">Meta</a>
+                <a href="">About</a>
+                <a href="">Blog</a>
+                <a href="">Jobs</a>
+                <a href="">Help</a>
+                <a href="">API</a>
+                <a href="">Privacy</a>
+                <a href="">Terms</a>
+                <a href="">Location</a>
+                <a href="">Popular</a>
+                <a href="">instagram Lite</a>
+                <a href="">Meta AI</a>
+        </div>
+    
+    <p>&copy; 2026 Instagram from meta </p>
+
+                
+                
+
+
+            
+    </footer>
+
+    
+    
+</body>
+</html>
