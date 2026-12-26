@@ -17,6 +17,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
+
         }
         main{
            /* border:5px solid red;*/
@@ -35,35 +36,46 @@
             font-family: "Roboto", Arial, sans-serif;
             padding-left: 10px;
         }
-        .center{
 
-           /* border: 2px solid rgb(174, 169, 169);*/
+
+
+
+      header .center{
+
+            /*border: 2px solid rgb(174, 169, 169);*/
             display: flex;
-            justify-content: center;
+            
+           /* justify-content: center;*/
             align-items: center;
-            gap:20px;
+            gap:0;
+            gap: 0;
+    }
           
-        }
-        .center input{
+        header .center input{
+            padding: 10px;
             width: 550px;
-            border: none;
             outline: none;
             height: 40px;
             border:2px solid rgb(174, 169, 169);
-            border-radius: 25px;
-        
-        
-
+            border-radius: 25px 0 0 25px;
+            border-collapse: collapse;
+            border-right: none;
         }
-        .center i{
-            border:1px solid;
+
+            
+
+         header .center button{
+            height: 40px;
+            border:2px solid rgb(174, 169, 169);
             padding:10px;
-        }
+            border-radius: 0px 25px 25px 0px;
+            margin: 0;
+            
+         }
+         header .center button i{
+            margin: 0;
+         }
 
-        
-
-
-        
         .right{
             /*border:1px solid;*/
             display: flex;
@@ -85,7 +97,11 @@
         span{
             background-color: gainsboro;
             border-radius: 25px;
-            padding: 10px;   
+            padding: 10px; 
+            padding-left: 10px;  
+            margin-left: 20px;
+            
+
         }
 
         i{
@@ -131,6 +147,9 @@
             padding: 20px;
             gap:25px;
         }
+        sup{
+    opacity: 0.7;
+        }
 
 
 
@@ -144,17 +163,24 @@
         <div class="left">
             <i class="fa-solid fa-bars"></i>
             <img src="youtube img.png">
-            <h2>YouTube</h2>
+            <h2>YouTube<sup>IN</sup></h2>
+            
         </div>
 
 
-        <div class="center">
-            <input type="text" placeholder="Search">
-            <i class="fa-solid fa-magnifying-glass"></i>
-            <span>
-            <i class="fa-solid fa-microphone"></i>
-            </span>
-        </div>
+        
+    <div class="center">
+        <input type="text" placeholder="Search">
+        <button>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    
+
+    <span>
+        <i class="fa-solid fa-microphone"></i>
+    </span>
+</div>
+        
 
 
         <div class="right">
